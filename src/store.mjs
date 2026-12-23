@@ -46,6 +46,11 @@ export async function saveSuccess(name, items, source = {}) {
   }
   const now = nowIso();
   const current = await readDataset(name);
+  if (!name.startsWith("news-") && (source.partial || source.stale || (!current.seed && items.length < (current.items?.length || 0)))) {
+    const error = new Error(source.lastError || `Giữ dữ liệu cũ: ${name} chưa đủ hoặc giảm số mục (${items.length}/${current.items?.length || 0}).`);
+    await markFailure(name, error);
+    throw error;
+  }
   await writeDataset(name, {
     ok: true,
     updatedAt: now,

@@ -391,7 +391,7 @@ export async function collectDocsTab(tab) {
       }
       fresh = uniqueBy(directItems, key);
       sourceMode = "direct";
-      partial = false;
+      partial = errors.some(e => !e.startsWith("Browser:"));
     } catch (error) {
       errors.push(`Trực tiếp: ${error?.message || error}`);
     }
@@ -514,7 +514,7 @@ export async function collectTthc() {
       fresh = uniqueBy(directItems, key);
       if (fresh.length < 3) throw new Error(`Chỉ lấy được ${fresh.length} TTHC.`);
       sourceMode = "direct";
-      partial = false;
+      partial = errors.some(e => !e.startsWith("Browser:"));
     } catch (error) {
       errors.push(`Trực tiếp: ${error?.message || error}`);
     }
@@ -591,7 +591,7 @@ export async function collectVideos() {
         const page = await fetchTextDetailed(pageUrl, { retries: 1 });
         items.push(...parseVideos(page.text, page.url));
       } catch (error) {
-        console.warn("[collector] videos bỏ qua một trang:", error.message);
+        throw new Error(`Video: không tải được trang: ${error.message}`);
       }
     }
     items = uniqueBy(items, (x) => `${x.title}|${x.videoUrl}`);
@@ -675,7 +675,7 @@ export async function collectDnrrvt() {
       sourceUrl = first.url;
       sourceStatus = first.status;
       sourceMode = "direct";
-      partial = false;
+      partial = errors.some(e => !e.startsWith("Browser:"));
     } catch (error) {
       errors.push(`Trực tiếp: ${error?.message || error}`);
     }

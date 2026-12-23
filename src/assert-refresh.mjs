@@ -4,19 +4,8 @@ import path from "node:path";
 const mode = process.env.MODE || "full";
 const dataDir = path.resolve(process.cwd(), "docs/data");
 
-const critical =
-  mode === "news"
-    ? ["news-thue", "news-kinhte", "news-thongbao"]
-    : [
-        "news-thue",
-        "news-kinhte",
-        "news-thongbao",
-        "docs-huongdan",
-        "docs-khac",
-        "docs-nganh",
-        "tthc",
-        "dnrrvt",
-      ];
+const groups = {news:["news-thue","news-kinhte","news-thongbao"], docs:["docs-huongdan","docs-khac","docs-nganh"], risk:["dnrrvt"], tthc:["tthc","tthc-phananh"], other:["dvc","videos"]};
+const critical = mode === "full" ? Object.values(groups).flat() : groups[mode] || [];
 
 const minimum = {
   "news-thue": 5,
@@ -105,8 +94,9 @@ for (const name of critical) {
 if (bad.length) {
   console.error("Cập nhật chưa đạt yêu cầu dữ liệu chính thức:");
   for (const line of bad) console.error(`- ${line}`);
-  console.error("Workflow dừng để không đẩy dữ liệu sai lên GitHub Pages.");
-  process.exit(1);
+  console.error("Có nhóm chưa đạt yêu cầu.");
+  if (mode === "news") process.exit(1);
+  console.warn("V4.3: giữ dữ liệu cũ cho nhóm lỗi, cho phép xuất bản nhóm hợp lệ.");
 }
 
 console.log("Tất cả bộ dữ liệu quan trọng đạt yêu cầu.");

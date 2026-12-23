@@ -349,7 +349,7 @@ export async function browserCrawlDocumentForm({
           if (cmdInput) cmdInput.value = "";
           return true;
         });
-        if (!hasForm) break;
+        if (!hasForm) { errors.push(`Trang ${pageNum}: thiếu form`); break; }
         await Promise.all([
           page.waitForNavigation({ waitUntil: "domcontentloaded", timeout: config.browserTimeoutMs }),
           page.evaluate((value) => {
@@ -363,11 +363,11 @@ export async function browserCrawlDocumentForm({
         const html = await page.content();
         const parsed = parseItems(html, page.url()) || [];
         visitedUrls.push(page.url());
-        if (!parsed.length) break;
+        if (!parsed.length) { errors.push(`Trang ${pageNum}: rỗng`); break; }
         const before = items.length;
         items.push(...parsed);
         items = uniqueBy(items, (x) => `${x.code || ""}|${x.date || ""}|${x.title || ""}`);
-        if (items.length === before) break;
+        if (items.length === before) { errors.push(`Trang ${pageNum}: trùng dữ liệu`); break; }
       } catch (error) {
         errors.push(`Trang ${pageNum}: ${error?.message || error}`);
         break;
