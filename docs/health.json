@@ -2,7 +2,7 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-23T21:15:13.217Z",
+  "generatedAt": "2026-12-23T23:23:56.227Z",
   "sourceHost": "nghean.gdt.gov.vn",
   "liveDatasets": 6,
   "requiredDatasets": [
@@ -25,7 +25,7 @@
       "seed": true,
       "itemCount": 10,
       "updatedAt": "2026-07-14T02:49:27.000Z",
-      "lastAttemptAt": "2026-07-14T02:49:27.000Z",
+      "lastAttemptAt": "2026-12-23T23:23:55.405Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt",
       "sourceMode": "",
       "fetchedItemCount": 0,
@@ -33,7 +33,7 @@
       "firstPageItemCount": 0,
       "visitedPages": 0,
       "imageCount": 0,
-      "lastError": "Dữ liệu khởi tạo từ file HTML đã cung cấp; GitHub Actions sẽ thay bằng dữ liệu mới khi nguồn cho phép."
+      "lastError": "Chưa xác nhận hết các trang DNRRVT."
     },
     "docs-huongdan": {
       "ok": true,
