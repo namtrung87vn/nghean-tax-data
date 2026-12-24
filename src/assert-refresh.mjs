@@ -47,6 +47,8 @@ for (const name of critical) {
   const count = items.length;
   const min = minimum[name] || 1;
 
+  const safeNews = name.startsWith("news-") && data.ok && !data.seed && count >= min && data.sourceMode === "browser" && data.diagnostics?.browser?.firstPageValidated === true && data.diagnostics?.finalizer?.trusted === true && items.every(item => isOfficialNewsUrl(item?.url)) && ["partial", "retained"].includes(data.diagnostics?.finalizer?.refreshStatus);
+  if (safeNews) { console.warn(`${name}: ${data.diagnostics.finalizer.refreshStatus}; dữ liệu chính thức, chưa cập nhật đầy đủ.`); continue; }
   if (
     !data.ok ||
     data.seed ||

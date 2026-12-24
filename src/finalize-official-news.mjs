@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 
 const DATA_DIR = path.resolve(process.cwd(), "docs/data");
 const DATASETS = ["news-thue", "news-kinhte", "news-thongbao"];
@@ -98,7 +99,10 @@ async function processDataset(name) {
   const diag = data?.diagnostics?.browser || {};
 
   const rawItems = Array.isArray(data.items) ? data.items : [];
-  const officialItems = rawItems.filter((item) => isOfficialArticleUrl(item?.url));
+  const officialItems = rawItems.filter((item) => isOfficialArticleUrl(item?.url) && String(item.title || "").trim() && item.tab === name.slice(5));
+  let previous = null;
+  try { previous = JSON.parse(execFileSync("git", ["show", `HEAD:docs/data/${name}.json`], {encoding:"utf8", maxBuffer: 32*1024*1024})); } catch {}
+  const oldItems = previous?.ok && !previous.seed && previous.sourceMode === "browser" && previous.diagnostics?.browser?.firstPageValidated === true && previous.diagnostics?.finalizer?.trusted === true ? (previous.items || []).filter(item => isOfficialArticleUrl(item?.url) && item.tab === name.slice(5) && String(item.title || "").trim()) : [];
 
   const browserErrors = Array.isArray(diag.errors) ? diag.errors : [];
   const fetchedCount = Number(data.fetchedItemCount || 0);
@@ -110,30 +114,19 @@ async function processDataset(name) {
     fetchedCount >= MIN_ITEMS &&
     officialItems.length >= MIN_ITEMS;
 
-  const browserIsGood =
-    baseBrowserIsGood &&
-    (
-      browserErrors.length === 0 ||
-      (
-        browserErrors.length <= MAX_TOLERATED_BROWSER_ERRORS &&
-        fetchedCount >= STRONG_ITEM_COUNT &&
-        officialItems.length >= STRONG_ITEM_COUNT
-      )
-    );
-
+  const browserIsGood = baseBrowserIsGood && isOfficialArticleUrl(diag.firstUrl || data.sourceUrl) && !data.seed && (!data.stale || data.partial) && (browserErrors.length === 0 || (fetchedCount >= STRONG_ITEM_COUNT && officialItems.length >= STRONG_ITEM_COUNT));
   if (!browserIsGood) {
-    throw new Error(
-      `${name}: dữ liệu Browser chưa đủ tin cậy. ` +
-      `source=${data.sourceMode || "-"}, firstPageValidated=${Boolean(diag.firstPageValidated)}, ` +
-      `errors=${browserErrors.length}, ` +
-      `fetched=${data.fetchedItemCount || 0}, official=${officialItems.length}`
-    );
+    const reason = `${name}: không đạt xác thực nguồn hoặc số lượng; errors=${browserErrors.length}, fetched=${fetchedCount}`;
+    if (!oldItems.length) throw new Error(reason + "; không có bản cũ đã xác thực");
+    await fs.writeFile(file, JSON.stringify({...previous, items:oldItems, itemCount:oldItems.length, fetchedItemCount:0, stale:true, partial:true, lastAttemptAt:new Date().toISOString(), lastError:reason, diagnostics:{...previous.diagnostics, finalizer:{...previous.diagnostics.finalizer, refreshStatus:"retained"}}}, null, 2)+"\n");
+    console.warn(reason + "; giữ bản cũ");
+    return;
   }
-
+  const incomplete = browserErrors.length > 0 || Boolean(data.partial) || Boolean(diag.hitPageLimit);
   const seen = new Set();
   const cleaned = [];
 
-  for (const original of officialItems) {
+  for (const original of (incomplete ? [...officialItems, ...oldItems] : officialItems)) {
     const item = { ...original };
 
     item.date = repairSuspiciousDate(item);
@@ -167,11 +160,11 @@ async function processDataset(name) {
     sourceUpdatedAt: now,
     lastAttemptAt: now,
     stale: false,
-    partial: false,
+    partial: incomplete,
     seed: false,
-    lastError: "",
+    lastError: incomplete ? `Cập nhật một phần: ${browserErrors.length} lỗi Browser; giữ tin cũ đã xác thực nếu có.` : "",
     sourceMode: "browser",
-    fetchedItemCount: cleaned.length,
+    fetchedItemCount: officialItems.length,
     itemCount: cleaned.length,
     items: cleaned,
     officialOnly: true,
@@ -179,6 +172,7 @@ async function processDataset(name) {
       ...(data.diagnostics || {}),
       finalizer: {
         trusted: true,
+        refreshStatus: incomplete ? "partial" : "live",
         officialHost: OFFICIAL_HOST,
         officialItemCount: cleaned.length,
         browserErrorCount: browserErrors.length,
@@ -199,10 +193,12 @@ async function processDataset(name) {
 
   await fs.writeFile(file, JSON.stringify(output, null, 2) + "\n", "utf8");
   console.log(
-    `[finalize] ${name}: ${cleaned.length} tin chính thức, browserErrors=${browserErrors.length}, stale=false, partial=false`
+    `[finalize] ${name}: ${cleaned.length} tin chính thức, browserErrors=${browserErrors.length}, stale=false, partial=${incomplete}`
   );
 }
 
+let failed = false;
 for (const name of DATASETS) {
-  await processDataset(name);
+  try { await processDataset(name); } catch (error) { console.error(error.message); failed = true; }
 }
+if (failed) process.exitCode = 1;
