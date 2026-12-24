@@ -2,7 +2,7 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-24T06:38:11.167Z",
+  "generatedAt": "2026-12-24T07:56:11.102Z",
   "sourceHost": "nghean.gdt.gov.vn",
   "liveDatasets": 6,
   "requiredDatasets": [
@@ -89,7 +89,7 @@
       "seed": true,
       "itemCount": 13,
       "updatedAt": "2026-07-09T15:15:00.000Z",
-      "lastAttemptAt": null,
+      "lastAttemptAt": "2026-12-24T07:55:07.591Z",
       "sourceUrl": "",
       "sourceMode": "",
       "fetchedItemCount": 0,
@@ -97,7 +97,7 @@
       "firstPageItemCount": 0,
       "visitedPages": 0,
       "imageCount": 0,
-      "lastError": "Dữ liệu khởi tạo từ bản HTML Thuế Nghệ An đã lưu. GitHub Actions sẽ tự thay bằng dữ liệu mới khi kết nối nguồn thành công."
+      "lastError": "/wps/portal: http://nghean.gdt.gov.vn/wps/portal: fetch failed | https://nghean.gdt.gov.vn/wps/portal: fetch failed | /wps/portal/nghean: http://nghean.gdt.gov.vn/wps/portal/nghean: fetch failed | https://nghean.gdt.gov.vn/wps/portal/nghean: fetch failed | /wps/portal/?uri=nm:oid:Z6_049IL8VSO3AM00I1935RNOCEO2: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3AM00I1935RNOCEO2: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3AM00I1935RNOCEO2: fetch failed"
     },
     "news-kinhte": {
       "ok": true,
@@ -185,7 +185,7 @@
       "seed": true,
       "itemCount": 4,
       "updatedAt": "2026-07-09T15:15:00.000Z",
-      "lastAttemptAt": "2026-08-30T06:20:26.113Z",
+      "lastAttemptAt": "2026-12-24T07:56:10.526Z",
       "sourceUrl": "",
       "sourceMode": "",
       "fetchedItemCount": 0,
