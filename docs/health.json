@@ -2,7 +2,7 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-26T06:25:12.895Z",
+  "generatedAt": "2026-12-26T06:29:13.026Z",
   "sourceHost": "nghean.gdt.gov.vn",
   "liveDatasets": 3,
   "requiredDatasets": [
@@ -153,7 +153,7 @@
       "seed": true,
       "itemCount": 1,
       "updatedAt": "2026-07-14T02:49:27.000Z",
-      "lastAttemptAt": "2026-12-25T19:13:02.945Z",
+      "lastAttemptAt": "2026-12-26T06:29:12.526Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_QOHUBB1A088P60A15IU4CO0031",
       "sourceMode": "",
       "fetchedItemCount": 0,
@@ -169,7 +169,7 @@
       "seed": true,
       "itemCount": 6,
       "updatedAt": "2026-07-14T02:49:27.000Z",
-      "lastAttemptAt": "2026-12-25T19:11:59.622Z",
+      "lastAttemptAt": "2026-12-26T06:28:09.313Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJ8800IHMB7OA4E7E1",
       "sourceMode": "",
       "fetchedItemCount": 0,
@@ -177,7 +177,7 @@
       "firstPageItemCount": 0,
       "visitedPages": 0,
       "imageCount": 0,
-      "lastError": "Chưa xác nhận hết các trang TTHC."
+      "lastError": "Browser: Trình duyệt không mở đúng trang TTHC tại https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9vSwsDAw8PXydzP0dTVzNXQ31wwkpiAJJ4wCOBkD9URAlMBOc_DxcDTx9wny9fQ1cjJ0dzWAKcJtRkBthkOmoqAgA4sE-3w!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/. | Trực tiếp: /wps/portal/?uri=nm:oid:Z6_049IL8VSOJ8800IHMB7OA4E7E1: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJ8800IHMB7OA4E7E1: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJ8800IHMB7OA4E7E1: fetch failed | /wps/portal/Home/tthc: http://nghean.gdt.gov.vn/wps/portal/Home/tthc: fetch failed | https://nghean.gdt.gov.vn/wps/portal/Home/tthc: fetch failed | /wps/portal/home/tthc: http://nghean.gdt.gov.vn/wps/portal/home/tthc: fetch failed | https://nghean.gdt.gov.vn/wps/portal/home/tthc: fetch failed"
     },
     "videos": {
       "ok": true,
