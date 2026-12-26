@@ -2,9 +2,9 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-25T22:44:53.535Z",
+  "generatedAt": "2026-12-26T01:27:42.706Z",
   "sourceHost": "nghean.gdt.gov.vn",
-  "liveDatasets": 5,
+  "liveDatasets": 3,
   "requiredDatasets": [
     "news-thue",
     "news-kinhte",
@@ -37,11 +37,11 @@
     },
     "docs-huongdan": {
       "ok": true,
-      "stale": false,
+      "stale": true,
       "seed": false,
       "itemCount": 1267,
       "updatedAt": "2026-12-25T19:06:13.955Z",
-      "lastAttemptAt": "2026-12-25T19:06:13.955Z",
+      "lastAttemptAt": "2026-12-26T01:17:27.264Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9jS3dLAw8XY39As09vIzMLI30wwkpiAJJ4wCOBkD9URAlMBOc_DxcDTx9wny9fQ1cjJ0dzWAKcJtRkBthkOmoqAgA5XjAcA!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 1267,
@@ -49,15 +49,15 @@
       "firstPageItemCount": 20,
       "visitedPages": 64,
       "imageCount": 0,
-      "lastError": ""
+      "lastError": "Browser: https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692\", waiting until \"domcontentloaded\"\u001b[22m\n | http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692: page.goto: net::ERR_BLOCKED_BY_CLIENT at http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692\nCall log:\n\u001b[2m  - navigating to \"http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692\", waiting until \"domcontentloaded\"\u001b[22m\n | Trực tiếp: /wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO39F80IE3NQ7HJ2692: fetch failed"
     },
     "docs-khac": {
       "ok": true,
-      "stale": false,
+      "stale": true,
       "seed": false,
       "itemCount": 19,
       "updatedAt": "2026-12-25T19:06:21.324Z",
-      "lastAttemptAt": "2026-12-25T19:06:21.324Z",
+      "lastAttemptAt": "2026-12-26T01:20:51.457Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9jcM83Aw8DR193X0c_YwtfA30wwkpiAJJ4wCOIP1RECUwE5z8PFwNPH3CfL19DVyMnR3NYApwm1GQG2GQ6aioCAD41oWK/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 19,
@@ -65,7 +65,7 @@
       "firstPageItemCount": 19,
       "visitedPages": 1,
       "imageCount": 0,
-      "lastError": ""
+      "lastError": "Browser: https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0\", waiting until \"domcontentloaded\"\u001b[22m\n | http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0\", waiting until \"domcontentloaded\"\u001b[22m\n | Trực tiếp: /wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSO3VHF0I1AMGLAN38M0: fetch failed"
     },
     "docs-nganh": {
       "ok": true,
@@ -73,7 +73,7 @@
       "seed": false,
       "itemCount": 2366,
       "updatedAt": "2026-12-24T19:18:48.975Z",
-      "lastAttemptAt": "2026-12-25T19:07:40.574Z",
+      "lastAttemptAt": "2026-12-26T01:27:41.621Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9vTxcDQw8PZyczQwNTQ0NXIz0wwkpiAJJ4wCOBkD9URAlMBOc_IBGePqE-Xr7GrgYOzuawRTgNqMgN8Ig01FREQC7CyJ2/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 2366,
@@ -81,7 +81,7 @@
       "firstPageItemCount": 30,
       "visitedPages": 80,
       "imageCount": 0,
-      "lastError": "Chưa xác nhận hết các trang văn bản."
+      "lastError": "Browser: https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2\", waiting until \"domcontentloaded\"\u001b[22m\n | http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2\", waiting until \"domcontentloaded\"\u001b[22m\n | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5\", waiting until \"domcontentloaded\"\u001b[22m\n | http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5: page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5\", waiting until \"domcontentloaded\"\u001b[22m\n | Trực tiếp: /wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611510D2: fetch failed | /wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5: http://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5: fetch failed | https://nghean.gdt.gov.vn/wps/portal/?uri=nm:oid:Z6_049IL8VSOJHE00IHBC611518V5: fetch failed"
     },
     "dvc": {
       "ok": true,
