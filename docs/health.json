@@ -2,9 +2,9 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-27T05:20:57.409Z",
+  "generatedAt": "2026-12-27T06:09:01.172Z",
   "sourceHost": "nghean.gdt.gov.vn",
-  "liveDatasets": 5,
+  "liveDatasets": 4,
   "requiredDatasets": [
     "news-thue",
     "news-kinhte",
@@ -37,11 +37,11 @@
     },
     "docs-huongdan": {
       "ok": true,
-      "stale": false,
+      "stale": true,
       "seed": false,
       "itemCount": 1267,
       "updatedAt": "2026-12-26T10:25:46.149Z",
-      "lastAttemptAt": "2026-12-26T10:25:46.149Z",
+      "lastAttemptAt": "2026-12-27T05:53:54.337Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9jS3dLAw8XY39As09vIzMLI30wwkpiAJJ4wCOBkD9URAlMBOc_DxcDTx9wny9fQ1cjJ0dzWAKcJtRkBthkOmoqAgA5XjAcA!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 1267,
@@ -49,15 +49,15 @@
       "firstPageItemCount": 20,
       "visitedPages": 64,
       "imageCount": 0,
-      "lastError": ""
+      "lastError": "Chưa xác nhận hết các trang văn bản."
     },
     "docs-khac": {
       "ok": true,
       "stale": false,
       "seed": false,
       "itemCount": 19,
-      "updatedAt": "2026-12-26T10:26:27.097Z",
-      "lastAttemptAt": "2026-12-26T10:26:27.097Z",
+      "updatedAt": "2026-12-27T05:54:00.708Z",
+      "lastAttemptAt": "2026-12-27T05:54:00.708Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9jcM83Aw8DR193X0c_YwtfA30wwkpiAJJ4wCOIP1RECUwE5z8PFwNPH3CfL19DVyMnR3NYApwm1GQG2GQ6aioCAD41oWK/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 19,
@@ -73,7 +73,7 @@
       "seed": false,
       "itemCount": 2366,
       "updatedAt": "2026-12-24T19:18:48.975Z",
-      "lastAttemptAt": "2026-12-26T10:27:40.834Z",
+      "lastAttemptAt": "2026-12-27T06:09:00.358Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDUwsPX0swoL9vTxcDQw8PZyczQwNTQ0NXIz0wwkpiAJJ4wCOBkD9URAlMBOc_IBGePqE-Xr7GrgYOzuawRTgNqMgN8Ig01FREQC7CyJ2/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
       "sourceMode": "browser",
       "fetchedItemCount": 2366,
@@ -81,7 +81,7 @@
       "firstPageItemCount": 30,
       "visitedPages": 80,
       "imageCount": 0,
-      "lastError": "Chưa xác nhận hết các trang văn bản."
+      "lastError": "Giữ dữ liệu cũ: docs-nganh chưa đủ hoặc giảm số mục (2364/2366)."
     },
     "dvc": {
       "ok": true,
