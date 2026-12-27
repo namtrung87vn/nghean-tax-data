@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-26T09:38:08.957Z",
-  "sourceUpdatedAt": "2026-12-26T09:38:08.957Z",
-  "lastAttemptAt": "2026-12-26T09:38:08.957Z",
+  "updatedAt": "2026-12-27T04:33:41.953Z",
+  "sourceUpdatedAt": "2026-12-27T04:33:41.953Z",
+  "lastAttemptAt": "2026-12-27T04:33:41.953Z",
   "stale": false,
   "partial": true,
   "seed": false,
@@ -10,7 +10,7 @@
   "sourceMode": "browser",
   "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/tZNNU4MwEIZ_DUdnE8KXR9A6xZZWW4GSSydA-NASqDDF_vvCeLJK0emYy05m3n3e3WQXKGyACnbIU9bkpWC77h5QbYuUW3tueOvlSn_Wke3aTxbGFlYWMvhfBdZiOkH23HNmDrond6YG9Ff5A8dEY_keUKCRaKomg0CkGWdCQnXecAkJ3tYS4lEpyuLYy6oojyGIwpgTzUCKJjMuJ0qIEz1MVBaimKgMG-ctffeklyv2e69hwtLG54IfXm3MJOiK1IcsZooG_iHnLbiifC-6f1z_of_pCF15wFfQR9Dk39AeugL9CDTdleHnRuSv-z01u7ErRcM_GthcmruqcN3CIMebt5XRviRZWmydCVH7UJ8Az6NWCw!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
   "sourceStatus": 200,
-  "fetchedItemCount": 60,
+  "fetchedItemCount": 95,
   "diagnostics": {
     "browser": {
       "firstUrl": "https://nghean.gdt.gov.vn/wps/portal/!ut/p/z1/tZNNU4MwEIZ_DUdnE8KXR9A6xZZWW4GSSydA-NASqDDF_vvCeLJK0emYy05m3n3e3WQXKGyACnbIU9bkpWC77h5QbYuUW3tueOvlSn_Wke3aTxbGFlYWMvhfBdZiOkH23HNmDrond6YG9Ff5A8dEY_keUKCRaKomg0CkGWdCQnXecAkJ3tYS4lEpyuLYy6oojyGIwpgTzUCKJjMuJ0qIEz1MVBaimKgMG-ctffeklyv2e69hwtLG54IfXm3MJOiK1IcsZooG_iHnLbiifC-6f1z_of_pCF15wFfQR9Dk39AeugL9CDTdleHnRuSv-z01u7ErRcM_GthcmruqcN3CIMebt5XRviRZWmydCVH7UJ8Az6NWCw!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
