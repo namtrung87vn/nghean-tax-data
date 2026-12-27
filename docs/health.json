@@ -2,7 +2,7 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2026-12-27T06:09:01.172Z",
+  "generatedAt": "2026-12-27T06:15:09.037Z",
   "sourceHost": "nghean.gdt.gov.vn",
   "liveDatasets": 4,
   "requiredDatasets": [
@@ -25,7 +25,7 @@
       "seed": true,
       "itemCount": 10,
       "updatedAt": "2026-07-14T02:49:27.000Z",
-      "lastAttemptAt": "2026-12-26T13:36:22.021Z",
+      "lastAttemptAt": "2026-12-27T06:15:08.289Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt",
       "sourceMode": "",
       "fetchedItemCount": 0,
