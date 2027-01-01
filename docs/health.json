@@ -2,7 +2,7 @@
   "ok": true,
   "degraded": true,
   "service": "nghean-tax-github-pages",
-  "generatedAt": "2027-01-01T17:49:15.586Z",
+  "generatedAt": "2027-01-01T20:16:00.704Z",
   "sourceHost": "nghean.gdt.gov.vn",
   "liveDatasets": 5,
   "requiredDatasets": [
@@ -25,7 +25,7 @@
       "seed": true,
       "itemCount": 10,
       "updatedAt": "2026-07-14T02:49:27.000Z",
-      "lastAttemptAt": "2026-12-31T20:01:59.301Z",
+      "lastAttemptAt": "2027-01-01T20:15:58.753Z",
       "sourceUrl": "https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt",
       "sourceMode": "",
       "fetchedItemCount": 0,
@@ -33,7 +33,7 @@
       "firstPageItemCount": 0,
       "visitedPages": 0,
       "imageCount": 0,
-      "lastError": "Browser: https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt: Trình duyệt nhận HTML quá ngắn (254 byte) tại https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt | http://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt: Trình duyệt nhận HTML quá ngắn (254 byte) tại https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt | https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt: Trình duyệt nhận HTML quá ngắn (254 byte) tại https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt | http://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt: Trình duyệt nhận HTML quá ngắn (254 byte) tại https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt | Trực tiếp: /wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt: http://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt: fetch failed | https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt?1dmy&current=true&urile=wcm:path:/nghean/site/sa-dnrrcvt: fetch failed | /wps/portal/Home/dnrrvt: http://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt: fetch failed | https://nghean.gdt.gov.vn/wps/portal/Home/dnrrvt: fetch failed"
+      "lastError": "Chưa xác nhận hết các trang DNRRVT."
     },
     "docs-huongdan": {
       "ok": true,
